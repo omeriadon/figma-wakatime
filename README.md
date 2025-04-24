@@ -1,3 +1,7 @@
+Here from [Shipwrecked?](https://shipwrecked.hackclub.com) If you'd like to help contribute, send me a DM on the Slack!
+
+---
+
 # WakaTime for Figma
 
 Track your Figma design time automatically with WakaTime. Get insights about your design activity, time spent on different projects, and visualize your productivity patterns.
